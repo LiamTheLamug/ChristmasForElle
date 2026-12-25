@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#030103">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>For my Elle.</title>
+  <meta name="description" content="A rose for Christmas, from Liam.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23c1274a' d='M20 37C-14 12 10 -3 20 10C30 -3 54 12 20 37Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-scene="rose">
+<svg aria-hidden="true" width="0" height="0" class="definitions" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="star" viewBox="0 0 32 32"><path d="M16 0C17 13 19 15 32 16C19 17 17 19 16 32C15 19 13 17 0 16C13 15 15 13 16 0Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="heart" viewBox="0 0 32 32"><path d="M16 28.5C11.8 24.2 2 18.1 2 10.7C2 3.3 11.6.8 16 8.1C20.4.8 30 3.3 30 10.7C30 18.1 20.2 24.2 16 28.5Z"/></symbol>
+    <symbol id="mail" viewBox="0 0 32 26"><rect x="1.8" y="2.4" width="28.4" height="21.2" rx="3.2"/><path d="M3.2 4.3 16 14.2 28.8 4.3M2.9 22 12.8 12.1M29.1 22 19.2 12.1"/><path fill="currentColor" stroke="none" d="M16 18.6C15.2 17.6 10.5 14.8 10.5 12C10.5 9.4 14 8 16 10.8C18 8 21.5 9.4 21.5 12C21.5 14.8 16.8 17.6 16 18.6Z"/></symbol>
+    <symbol id="sprig" viewBox="0 0 100 24">
+      <path d="M2 11c32 0 57 0 94 2M45 11 32 4M66 12 52 20M82 13 69 4" stroke="currentColor" stroke-width="1"/>
+      <path d="M85 13q-4-8-18-10 3 8 18 10ZM65 12q-7 8-18 9 3-8 18-9ZM46 11Q38 4 27 2q4 9 19 9Z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="bud" viewBox="0 0 56 54">
+      <g fill="none" stroke-width="1.65" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M11 13C9 6 22 7 26 5 34 0 41 6 43 12 53 13 51 21 52 25 56 37 48 40 42 43 36 52 23 52 15 45 3 42 1 31 5 24 2 17 5 13 11 13Z"/>
+        <path d="M5 23C10 13 20 11 32 10 42 9 46 19 43 29 38 42 15 46 7 34M43 12C49 20 52 36 36 44 29 48 19 43 12 31 6 20 12 9 23 6M13 30C10 20 23 13 29 14 42 14 43 31 32 35 22 39 13 34 13 24M21 15C14 22 20 34 30 30 36 28 37 16 26 18 19 19 20 29 28 26L30 23"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+<main id="gift">
+  <canvas id="night" aria-hidden="true"></canvas>
+  <canvas id="type" aria-hidden="true"></canvas>
+  <div class="story">
+    <div id="touch" tabindex="0" role="button" aria-label="Play with the rose. Drag to move the letters. Hold still or press Enter for a surprise."></div>
+    <span id="gesture" aria-live="polite"></span>
+    <div class="invitation">
+      <button id="read" aria-haspopup="dialog" aria-controls="note">
+        <svg aria-hidden="true"><use href="#mail"/></svg>
+        <span>Open your letter</span>
+      </button>
+    </div>
+  </div>
+  <div id="sealed" aria-hidden="true"><span class="wax"><svg><use href="#heart"/></svg></span></div>
+  <div id="note" inert role="dialog" aria-modal="true" aria-labelledby="salutation" tabindex="-1">
+   <div id="stationery">
+    <article>
+      <div class="paper-border" aria-hidden="true"></div>
+      <div class="flourish" aria-hidden="true"><svg><use href="#sprig"/></svg><svg><use href="#bud"/></svg><svg><use href="#sprig"/></svg></div>
+      <h2 id="salutation">My Elle,</h2>
+      <p>If I could give you one thing this Christmas, I think I'd let you spend a moment seeing yourself through my eyes.</p>
+      <p>Perhaps then you'd understand why I find myself so terribly fond of you, why even the most ordinary details of your existence fascinate me, and why loving you has become my favourite part of being alive.</p>
+      <p>Until I can place a real rose in your hands, I thought I'd make you one that could never wilt.</p>
+      <p class="wishes">Merry Christmas, my darling.</p>
+      <p class="sign">All my love,<br><i>Liam</i></p>
+      <div class="endmark" aria-hidden="true"><svg><use href="#star"/></svg></div>
+    </article>
+    <button id="return"><svg aria-hidden="true"><use href="#bud"/></svg>Back to the rose</button>
+   </div>
+  </div>
+</main>
+<script src="rose.js"></script>
+<script src="garden.js"></script>
+</body>
+</html>
