@@ -97,9 +97,9 @@ article:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.068;back
 .flourish,.endmark{display:flex;align-items:center;justify-content:center;gap:7px;pointer-events:none}
 .flourish svg{width:85px;height:22px;color:#a37940}.flourish svg:nth-child(2){width:42px;height:42px;color:#971837}.flourish svg:last-child{transform:scaleX(-1)}
 h2{font:italic 2.45rem/1.12 var(--serif);color:#941d35;margin:.54em 0 .56em}
-article p{margin:0 0 1.05em}
+article p{margin:0 0 1em;text-wrap:pretty}
 article .wishes,.sign i{color:#981f37}
-.sign{margin-bottom:5px}.sign i{font:italic 2.64rem/1.2 var(--serif)}
+.sign{margin-bottom:5px}.sign i{font:italic 2.45rem/1.12 var(--serif);white-space:nowrap}
 .endmark{color:#b48745}.endmark:before,.endmark:after{content:"";height:1px;width:38px;background:#c8a16f}
 .endmark svg{width:13px;height:13px}
 
@@ -117,7 +117,7 @@ article .wishes,.sign i{color:#981f37}
   article{font-size:clamp(1rem,4.2vw,1.15rem);padding:30px clamp(27px,7.8vw,48px) 26px}
   .paper-border{inset:10px}h2{font-size:2.1rem}
   .flourish svg{width:72px}.flourish svg:nth-child(2){width:36px;height:36px}
-  .sign i{font-size:2.34rem}
+  .sign i{font-size:clamp(1.75rem,8.6vw,2.1rem)}
 }
 @media(max-height:510px) and (orientation:landscape){
   :root{--foot:max(10px,env(safe-area-inset-bottom));--button:44px}
